@@ -13,7 +13,9 @@ public class MainController {
     }
 
     @GetMapping("/hello")
-    public void hello() {
+    @ResponseBody
+    public String hello() {
         System.out.println("hello() 메서드 호출됨!");
+        return "hello";
     }
 }
